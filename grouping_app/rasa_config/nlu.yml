@@ -1,0 +1,13 @@
+# nlu.yml - Rasa NLU training data
+version: "3.1"
+
+nlu:
+- intent: group_data
+  examples: |
+    - I need to group [players](entity_level) by [team](group_level_1) and then by [position](group_level_2)
+    - organize my [items](entity_level) by [store](group_level_1) and then [aisle](group_level_2)
+    - group my [songs](entity_level) by [artist](group_level_1) and then by [album](group_level_2)
+    - please group [employees](entity_level) by their [department](group_level_1) and then by [job title](group_level_2)
+    - arrange the [cars](entity_level) by [manufacturer](group_level_1) then by [model](group_level_2)
+    - I want to see [students](entity_level) grouped by [grade](group_level_1) and sub-grouped by [homeroom](group_level_2)
+    - show me the [products](entity_level) by [category](group_level_1) and then [brand](group_level_2)

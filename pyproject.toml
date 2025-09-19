@@ -1,0 +1,23 @@
+[project]
+name = "spacy-rasa-basketball-xml"
+version = "0.1.0"
+description = "This system uses Flask for the web interface, Rasa for intent and entity extraction, and spaCy for further data-point analysis to generate a dynamic XML grouping configuration file."
+authors = [
+    {name = "George Clayton Bennett",email = "GEORGE.BENNETT@memphistn.gov"}
+]
+license = {text = "BSD-3"}
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "flask (>=3.1.2,<4.0.0)",
+    "rasa (>=3.6.21,<4.0.0)",
+    "spacy (>=3.8.7,<4.0.0)"
+]
+
+[tool.poetry]
+# disable package installation
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
